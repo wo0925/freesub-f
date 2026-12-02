@@ -5,52 +5,52 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vmess
-  server: cf.0sm.com
+  type: vless
+  server: 104.16.10.72
   port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - xiaohe
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: vmess.lbw666.dpdns.org
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 02 - xiaohe
-  type: vless
-  server: chatgpt.com
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 172.64.146.66
+  server: 188.114.98.0
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: farsnewsir.pages.dev
   network: ws
   ws-opts:
-    path: /vl-53580685
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: farsnewsir.pages.dev
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: 104.17.50.53
+  server: 162.159.254.3
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -64,46 +64,46 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - xiaohe
   type: vless
-  server: 172.66.40.229
-  port: 8443
-  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  server: 188.114.98.0
+  port: 443
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: highspeed.sahanwickramasinghe.com
+  servername: senflarelink-node-c43.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /flow=
     headers:
-      Host: highspeed.sahanwickramasinghe.com
+      Host: senflarelink-node-c43.pages.dev
 - name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  server: 104.24.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: highspeed.sahanwickramasinghe.com
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /
+    path: /tyxyws
     headers:
-      Host: highspeed.sahanwickramasinghe.com
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 07 - xiaohe
   type: vless
-  server: 104.24.225.89
+  server: 104.21.219.160
   port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
+    path: /tyxyws
     headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 08 - xiaohe
   type: vless
   server: 172.64.155.209
