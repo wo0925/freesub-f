@@ -6,21 +6,20 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 172.67.203.93
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  server: 188.114.98.0
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: gemini.mrparazit.dev
+      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 104.18.30.133
+  server: 8.6.112.4
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -31,60 +30,6 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  type: vless
-  server: 188.114.96.6
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 04 - xiaohe
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 05 - xiaohe
-  type: vless
-  server: cloudzy.tvbs747.eu.cc
-  port: 443
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: cloudzy.tvbs747.eu.cc
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: cloudzy.tvbs747.eu.cc
-- name: 🌐 其他地区 (Other) 06 - xiaohe
-  type: vless
-  server: 104.21.52.198
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: gemini.mrparazit.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: gemini.mrparazit.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,10 +37,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - xiaohe
   - 🌐 其他地区 (Other) 02 - xiaohe
-  - 🌐 其他地区 (Other) 03 - xiaohe
-  - 🌐 其他地区 (Other) 04 - xiaohe
-  - 🌐 其他地区 (Other) 05 - xiaohe
-  - 🌐 其他地区 (Other) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -103,9 +44,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - xiaohe
   - 🌐 其他地区 (Other) 02 - xiaohe
-  - 🌐 其他地区 (Other) 03 - xiaohe
-  - 🌐 其他地区 (Other) 04 - xiaohe
-  - 🌐 其他地区 (Other) 05 - xiaohe
-  - 🌐 其他地区 (Other) 06 - xiaohe
 rules:
 - MATCH,PROXIES
