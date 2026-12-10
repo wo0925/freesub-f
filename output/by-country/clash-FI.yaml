@@ -6,27 +6,32 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: ser4.plasmoon.ir
-  port: 2070
-  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
+  server: 151.245.139.15
+  port: 2053
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: tun2.plasmoon.ir
-- name: 🇫🇮 FI 02 - xiaohe
-  type: vless
-  server: 84.22.150.39
-  port: 7443
-  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  servername: d-fi3.mixerobxod.site
   network: ws
   ws-opts:
-    path: /@Marisa_kristi
+    path: /e836aaccf195
     headers:
-      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+      Host: d-fi3.mixerobxod.site
+- name: 🇫🇮 FI 02 - xiaohe
+  type: vless
+  server: 151.245.139.15
+  port: 2053
+  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: d-fi3.mixerobxod.site
+  network: ws
+  ws-opts:
+    path: /e836aaccf195
+    headers:
+      Host: d-fi3.mixerobxod.site
 proxy-groups:
 - name: PROXIES
   type: select
