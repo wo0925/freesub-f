@@ -6,19 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   type: vmess
-  server: 153.52.92.229
-  port: 11652
-  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: SwagMeli
-    headers:
-      Host: SwagMeli
+  servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vmess
   server: 168.222.66.15
@@ -60,17 +56,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
   type: ss
   server: 168.222.66.9
   port: 19999
@@ -88,7 +73,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -100,6 +84,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
 rules:
 - MATCH,PROXIES
